@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-09T03:16:40Z",
- "count": 33,
+ "updated": "2026-12-09T20:00:18Z",
+ "count": 34,
  "jobs": [
+  {
+   "key": "c001677fa8933631",
+   "company": "Man Group",
+   "title": "Technology Summer Internship",
+   "location": "Sofia",
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978895101",
+   "category": "summer",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
   {
    "key": "1d7d29fb0b7a04c8",
    "company": "Point72",
