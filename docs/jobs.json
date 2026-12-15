@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-13T20:57:31Z",
- "count": 34,
+ "updated": "2026-12-15T00:39:10Z",
+ "count": 33,
  "jobs": [
+  {
+   "key": "f0c3b02a705547d3",
+   "company": "Point72",
+   "title": "Macro Data Analyst Internship",
+   "location": "London, UK",
+   "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002",
+   "category": "summer",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-15"
+  },
   {
    "key": "c001677fa8933631",
    "company": "Man Group",
@@ -11,16 +21,6 @@
    "category": "summer",
    "posted": "2026-12-10",
    "first_seen": "2026-12-09"
-  },
-  {
-   "key": "1d7d29fb0b7a04c8",
-   "company": "Point72",
-   "title": "Point72 Academy 2026 Investment Analyst Program for Experienced Professionals \u2013 Japan",
-   "location": "Tokyo",
-   "url": "https://boards.greenhouse.io/point72/jobs/8539271002?gh_jid=8539271002",
-   "category": "graduate",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
   },
   {
    "key": "3a32ff132572e771",
@@ -88,16 +88,6 @@
    "title": "Technology Graduate Programme \u2013 Software Engineer (C#/.Net)",
    "location": "Sofia",
    "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978867101",
-   "category": "graduate",
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-05"
-  },
-  {
-   "key": "f06584a9bd1cebd3",
-   "company": "Man Group",
-   "title": "Technology Graduate Programme \u2013 Software Engineer (Python)",
-   "location": "Sofia",
-   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978868101",
    "category": "graduate",
    "posted": "2026-11-05",
    "first_seen": "2026-11-05"
