@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T00:39:10Z",
- "count": 33,
+ "updated": "2026-12-16T01:56:19Z",
+ "count": 32,
  "jobs": [
   {
    "key": "f0c3b02a705547d3",
@@ -129,16 +129,6 @@
    "location": "United States",
    "url": "https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002",
    "category": "summer",
-   "posted": "2026-11-09",
-   "first_seen": "2026-10-19"
-  },
-  {
-   "key": "231220b69b766ac2",
-   "company": "Point72",
-   "title": "Quantitative Developer Intern",
-   "location": "New York",
-   "url": "https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002",
-   "category": "off-cycle",
    "posted": "2026-11-09",
    "first_seen": "2026-10-19"
   },
