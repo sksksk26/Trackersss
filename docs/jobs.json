@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-24T13:18:00Z",
- "count": 33,
+ "updated": "2026-12-24T22:30:56Z",
+ "count": 35,
  "jobs": [
+  {
+   "key": "65a34552046d99ab",
+   "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "location": "Singapore",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+   "category": "off-cycle",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "key": "bc855234dbbd0457",
+   "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "location": "London, Paris, Hong Kong",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+   "category": "off-cycle",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
   {
    "key": "f06584a9bd1cebd3",
    "company": "Man Group",
