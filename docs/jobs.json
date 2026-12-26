@@ -1,16 +1,176 @@
 {
- "updated": "2026-12-26T12:29:37Z",
- "count": 35,
+ "updated": "2026-12-26T21:25:33Z",
+ "count": 52,
  "jobs": [
   {
-   "key": "65a34552046d99ab",
-   "company": "Point72",
-   "title": "Quantitative Researcher Intern",
-   "location": "Singapore",
-   "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+   "key": "15ce54c6bcde50c9",
+   "company": "Deutsche Bank",
+   "title": "Finance Intern",
+   "location": "Sao Paulo Edificio Pedro Mariz",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Sao-Paulo-Edificio-Pedro-Mariz/Finance-Intern_R0447144-1",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "614e7f9a855c9e67",
+   "company": "Deutsche Bank",
+   "title": "Investment Bank \u2013 Local Intern China",
+   "location": "2 Locations",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Shanghai-Two-IFC/Investment-Bank---Local-Intern-China_R0391022",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "915d8d6a4c2ab6af",
+   "company": "Deutsche Bank",
+   "title": "Investment Banking intern - YTP program",
+   "location": "Singapore, One Raffles Quay",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/Investment-Banking-intern---YTP-program_R0453769",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "a5d26b1c88814228",
+   "company": "Deutsche Bank",
+   "title": "Trade Finance and Lending Intern",
+   "location": "Sao Paulo Edificio Pedro Mariz",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Sao-Paulo-Edificio-Pedro-Mariz/Trade-Finance-and-Lending-Intern_R0448350",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "e76ff34cc49f77dc",
+   "company": "Deutsche Bank",
+   "title": "Corporate Bank - Coverage Local Intern",
+   "location": "Beijing China Central Place",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Beijing-China-Central-Place/Corporate-Bank---Coverage-Local-Intern_R0445071",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "be14ce416fb45614",
+   "company": "Deutsche Bank",
+   "title": "Latam GEM Credit Flow Corporate Intern",
+   "location": "Brazil, Sao Paulo, Offsite",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brazil-Sao-Paulo-Offsite/Latam-GEM-Credit-Flow-Corporate-Intern_R0452242-1",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "abe8c9c1da4b5a44",
+   "company": "Deutsche Bank",
+   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
+   "location": "Milano Bicocca Calendario 3",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "90a0b7c42c451790",
+   "company": "Deutsche Bank",
+   "title": "Internship  Risk Management (f/m/x)",
+   "location": "Milano Bicocca Calendario 3",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship--Risk-Management--f-m-x-_R0451704",
    "category": "off-cycle",
    "posted": "2026-12-24",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "d172af7b4179fd9c",
+   "company": "Deutsche Bank",
+   "title": "O&A Benelux Coverage Seasonal Intern (f/m/x)",
+   "location": "Amsterdam",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/O-A-Benelux-Coverage-Seasonal-Intern--f-m-x-_R0453348",
+   "category": "off-cycle",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "2e032e4bbadea3ea",
+   "company": "Deutsche Bank",
+   "title": "Internship - Corporate Coverage Switzerland (F/M/X)",
+   "location": "Z\u00fcrich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Corporate-Coverage-Switzerland--F-M-X-_R0460621",
+   "category": "off-cycle",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "4e402921cbeb2ce9",
+   "company": "Deutsche Bank",
+   "title": "Internship Private Equity, Club Deal Team (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "0cfe443b415ecddc",
+   "company": "Deutsche Bank",
+   "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+   "location": "Milano Via Turati 25-27",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455361",
+   "category": "off-cycle",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "793cd3b7e951347c",
+   "company": "Deutsche Bank",
+   "title": "2027 DWS Graduate Program (P.A.C.E.) -  Client Coverage Division \u2013 Singapore",
+   "location": "Singapore, One Raffles Quay",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/XMLNAME-2027-DWS-Graduate-Program--PACE-----Client-Coverage-Division---Singapore_R0439327-1",
+   "category": "graduate",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "92ae8c8843679371",
+   "company": "Deutsche Bank",
+   "title": "O&A Benelux Coverage Graduate 2027 (f/m/x)",
+   "location": "Amsterdam",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/O-A-Benelux-Coverage-Graduate-2027--f-m-x-_R0453353",
+   "category": "graduate",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "eef95ac757bfb396",
+   "company": "Deutsche Bank",
+   "title": "2027 Graduate Programme - DCM & Syndicate Analyst (f/m/x)",
+   "location": "Z\u00fcrich Uraniastrasse 9",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/XMLNAME-2027-Graduate-Programme---DCM---Syndicate-Analyst--f-m-x-_R0453097",
+   "category": "graduate",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "e65b685092902a1a",
+   "company": "Deutsche Bank",
+   "title": "Graduate Programme Wealth Management 2027 - Madrid (f/m/x)",
+   "location": "Madrid Paseo Castellana 18",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Madrid-Paseo-Castellana-18/Graduate-Programme-Wealth-Management-2027---Madrid--f-m-x-_R0459473",
+   "category": "graduate",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "key": "792574d7e6a1ed51",
+   "company": "Deutsche Bank",
+   "title": "Private Banking Graduate Programme 2027 - Investment Manager Track (f/m/x)",
+   "location": "Brussels Avenue Marnix 13-15",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brussels-Avenue-Marnix-13-15/Private-Banking-Graduate-Programme-2027---Investment-Manager-Track--f-m-x-_R0459482",
+   "category": "graduate",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-26"
   },
   {
    "key": "bc855234dbbd0457",
@@ -18,6 +178,16 @@
    "title": "Quantitative Researcher Intern",
    "location": "London, Paris, Hong Kong",
    "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+   "category": "off-cycle",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "key": "65a34552046d99ab",
+   "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "location": "Singapore",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
    "category": "off-cycle",
    "posted": "2026-12-24",
    "first_seen": "2026-12-24"
