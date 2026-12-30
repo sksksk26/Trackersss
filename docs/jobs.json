@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-30T13:43:00Z",
- "count": 35,
+ "updated": "2026-12-30T23:17:33Z",
+ "count": 34,
  "jobs": [
+  {
+   "key": "65a34552046d99ab",
+   "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "location": "Singapore",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+   "category": "off-cycle",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
   {
    "key": "bc855234dbbd0457",
    "company": "Point72",
    "title": "Quantitative Researcher Intern",
    "location": "London, Paris, Hong Kong",
    "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
-   "category": "off-cycle",
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "key": "65a34552046d99ab",
-   "company": "Point72",
-   "title": "Quantitative Researcher Intern",
-   "location": "Singapore",
-   "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
    "category": "off-cycle",
    "posted": "2026-12-24",
    "first_seen": "2026-12-24"
@@ -328,16 +328,6 @@
    "title": "Quantitative Research Intern",
    "location": "New York, Seattle",
    "url": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002",
-   "category": "off-cycle",
-   "posted": "2026-12-18",
-   "first_seen": "2026-09-14"
-  },
-  {
-   "key": "beaefac4bca5e85c",
-   "company": "Point72",
-   "title": "Quantitative Research Intern (NLP)",
-   "location": "New York",
-   "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
    "category": "off-cycle",
    "posted": "2026-12-18",
    "first_seen": "2026-09-14"
